@@ -1,0 +1,15 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+body{
+    background: white;
+}
+
+.cuadro{
+    display:flex;
+    margin-top: 150px;
+}
+
+.cuadroExcusas{
+    margin: 0 auto;
+    padding: 125px 125px 125px 125px;
+}
